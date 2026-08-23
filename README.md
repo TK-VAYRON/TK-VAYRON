@@ -1,4 +1,4 @@
-# I'm Emmanuel
+# Emmanuel
 
 ## Microsoft Security & Cybersecurity Consultant
 
@@ -46,9 +46,11 @@ This portfolio will include projects such as:
 
 Projects will be added progressively as they are completed and reviewed.
 
-## Safe publishing policy
+## Portfolio principles
 
-All public projects in this profile are created specifically for educational and portfolio purposes.
+All projects in this profile are personal learning and portfolio initiatives based on public documentation, personal lab environments, simulated scenarios, and fictitious data.
+
+No confidential, proprietary, customer, or production information is included.
 
 They use:
 
